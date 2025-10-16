@@ -1,0 +1,14 @@
+.hh-header{position:relative;height:170px;margin-bottom:6px}
+.hh-company{position:absolute;top:45px;font:700 34px/1 Impact,system-ui;text-shadow:0 0 2px #000;padding-bottom:2px;border-bottom:1px dotted #999}
+.hh-slogan{position:absolute;top:100px}
+.hh-logo{position:absolute;right:0;width:360px;max-width:45%}
+.hh-sheet{position:relative;top:-10px;margin-top:20px}
+.hh-body{padding:6px}
+.hh-card{margin:7px 0}
+.hh-cart ul{margin:0;padding:0;list-style:none;font-size:smaller}
+.hh-cart img{width:28%;height:auto}
+.hh-product{text-align:center;padding:5px 2px;display:inline-block}
+.hh-product .card-body img{height:150px;max-width:95%}
+footer.card{margin-top:16px}
+.price{color:#333}
+.badge-pill{border-radius:999px;padding:.35rem .6rem}
